@@ -140,7 +140,7 @@ body {
     height: 20%; }
 
   .c7::after { 
-    /* background-color: rgba(255, 0, 0, 0.518); */
+    background-color: rgba(255, 0, 0, 0.518);
     bottom: 24%; 
     left: 39%; 
     width: 6%;
