@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 90px 20px 40px;
+  background: rgb(252, 230, 233);
+  overflow-x: hidden; 
+  overflow-y: auto; 
+  height: auto;
+}
+
+.title {
+  position: absolute;
+  top: 0;
+  left: 2%;
+  z-index: 10;
+  padding: 5px;
+  color: rgb(2, 107, 173);
+}
+
+
+.title h1 {
+  margin: 0 0 12px;
+  font-family: "optima-nova-lt-pro", sans-serif;
+  font-weight: 700;
+  font-size: 250%;
+}
+
+p {
+  position: absolute;
+  margin: 10px;
+  color: rgb(2, 107, 173);
+  
+}
+
+.basic {
+  top: 100%;
+  left: 2%;
+  padding: 10px 5px;
+  font-family: "optima-nova-lt-pro", sans-serif;
+    font-weight: 550;
+    font-style: bold; 
+    font-size: 90%;
+}
+
+.general {
+  top: 10%;
+  left: 1.4%;
+  width: 330px;
+  padding: 10px 5px;
+  font-family: "optima-nova-lt-pro", sans-serif;
+    font-weight: 400;
+    font-style: bold; 
+    font-size: 90%;
+}
+
+img {
+  display: block;
+  width: 110%;
+  height: auto;
+  border: 12px solid;
+  border-image: radial-gradient(circle at top left, rgb(2, 107, 173), transparent 70%) 1;
+}
+
+.container {
+  position: relative;
+  width: min(460px, 90vw);
+  font-family: "optima-nova-lt-pro", sans-serif;
+  font-weight: 400;
+  font-style: normal; 
+  font-size: 95%;
+  color: rgb(2, 107, 173);
+}
+
+.hotspot {
+  background: transparent;
+  position:absolute;
+  cursor: pointer;
+}
+
+.h1 {
+  /* background-color: rgba(0, 244, 45, 0.539); */
+  width: 20%;
+  height:10%;
+  top: 50%;
+  left: 40%;
+}
+
+.h2 {
+  /* background-color: rgba(0, 255, 242, 0.455); */
+  width: 16%;
+  height: 10%;
+  top: 34%;
+  left: 45%;
+}
+
+.h3 {
+  /* background-color: rgba(255, 251, 0, 0.412); */
+  width:22%;
+  height: 8%;
+  top: 26%;
+  left: 45%;
+}
+
+.h4 {
+  /* background-color: rgba(38, 203, 90, 0.514); */
+  width: 40%;
+  height: 10%;
+  top: 16%;
+  left: 36%;
+}
+
+.h5 {
+  /* background-color: rgba(93, 0, 255, 0.448); */
+  width:30%;
+  height: 8%;
+  bottom: 23%;
+  left: 43%;
+}
+
+.h6 {
+  /* background-color: rgba(255, 0, 51, 0.514); */
+  width: 11%;
+  height: 24%;
+  top:  34%;
+  left: 22%;
+}
+
+.h7 {
+  /* background-color: #cfa4fa83;
+  width: 15%; */
+  height: 8%;
+  top:  22%;
+  left: 13%;
+}
+
+.h8 {
+   /* background-color: rgba(4, 255, 17, 0.53434); */
+  width: 13%;
+  height: 12%;
+  top:  50%;
+  left: 83%;
+}
+
+.h9 {
+  /* background-color: rgba(21, 2, 54, 0.534); */
+  width: 13%;
+  height:8%;
+  top:  55%;
+  left: 55%;
+}
+
+.h10 {
+  /* background-color: rgba(38, 38, 112, 0.534); */
+  width: 17%;
+  height:6%;
+  top:  77%;
+  left: 30%;
+}
+
+.h11 {
+  /* background-color: rgba(46, 86, 98, 0.534); */
+  width: 100%;
+  height:14%;
+  top:  2%;
+  left: 4%;
+}
+
+.h12 {
+  /* background-color: rgba(255, 191, 243, 0.534); */
+  width: 100%;
+  height: 14%;
+  bottom: 4%;
+  left: 4%;
+}
+
+
+
+.info {
+  /* background-color: blue;  */
+  position:absolute;
+  display:none;
+}
+
+.i1 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 300px;
+}
+
+.i2 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 200px;
+}
+
+.i3 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 160px;
+}
+
+.i4 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 80px;
+}
+
+.i5 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  bottom: 80px;
+}
+
+.i6 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 250px;
+}
+
+.i7 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 130px;
+}
+
+.i8 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 320px;
+}
+
+.i9 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top: 360px;
+}
+
+.i10 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  bottom: 50px;
+}
+
+.i11 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  top:0px;
+}
+
+.i12 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 540px;
+  bottom: 20px;
+}

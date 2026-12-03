@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 90px 20px 40px;
+  background: rgb(252, 230, 233);
+  overflow-x: hidden; 
+  overflow-y: auto; 
+  height: auto;
+}
+
+.title {
+  position: absolute;
+  top: 0;
+  left: 2%;
+  z-index: 10;
+  padding: 5px;
+  color: rgb(2, 107, 173);
+}
+
+
+.title h1 {
+  margin: 0 0 12px;
+  font-family: "optima-nova-lt-pro", sans-serif;
+  font-weight: 700;
+  font-size: 250%;
+}
+
+p {
+  position: absolute;
+  margin: 10px;
+  color: rgb(2, 107, 173);
+  
+}
+
+.basic {
+  top: 100%;
+  left: 2%;
+  padding: 10px 5px;
+  font-family: "optima-nova-lt-pro", sans-serif;
+    font-weight: 550;
+    font-style: bold; 
+    font-size: 90%;
+}
+
+.general {
+  top: 6%;
+  left: 1.4%;
+  width: 330px;
+  padding: 10px 5px;
+  font-family: "optima-nova-lt-pro", sans-serif;
+    font-weight: 400;
+    font-style: bold; 
+    font-size: 90%;
+}
+
+img {
+  display: block;
+  width: 120%;
+  height: auto;
+  border: 12px solid;
+  border-image: radial-gradient(circle at top left, rgb(2, 107, 173), transparent 70%) 1;
+}
+
+.container {
+  position: relative;
+  width: min(460px, 90vw);
+  font-family: "optima-nova-lt-pro", sans-serif;
+  font-weight: 400;
+  font-style: normal; 
+  font-size: 95%;
+  color: rgb(2, 107, 173);
+}
+
+.hotspot {
+  background: transparent;
+  position:absolute;
+  cursor: pointer;
+}
+
+.h1 {
+  /* background-color: rgba(0, 26, 255, 0.539); */
+  width: 35%;
+  height: 22%;
+  top: 20%;
+  left: 43%;
+}
+
+.h2 {
+  /* background-color: rgba(0, 255, 242, 0.455); */
+  width: 25%;
+  height:13%;
+  top: 42%;
+  left: 49%;
+}
+
+.h3 {
+  /* background-color: rgba(255, 251, 0, 0.412); */
+  width:27%;
+  height:4%;
+  top: 15%;
+  left: 47%;
+}
+
+.h4 {
+  /* background-color: rgba(0, 255, 0, 0.514); */
+  width:24%;
+  height: 7%;
+  top: 56%;
+  left: 49%;
+}
+
+.h5 {
+  /* background-color: rgba(93, 0, 255, 0.448); */
+  width:70%;
+  height:5%;
+  top: 63%;
+  left: 23%;
+}
+
+.h6 {
+  /* background-color: rgba(255, 0, 51, 0.514); */
+  width: 66%;
+  height:15%;
+  top: 70%;
+  left: 25%;
+}
+
+
+.info {
+  /* background-color: blue;  */
+  position:absolute;
+  display:none;
+}
+
+.i1 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 580px;
+  top: 120px;
+}
+
+.i2 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 580px;
+  top: 190px;
+}
+
+.i3 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 580px;
+  top: 40px;
+}
+
+.i4 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 580px;
+  top: 280px;
+}
+
+.i5 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 580px;
+  top: 300px;
+}
+
+.i6 {
+  /* background-color: rgb(0, 234, 255); */
+  padding: 10px;
+  width: 400px;
+  left: 580px;
+  bottom: 20px;
+}

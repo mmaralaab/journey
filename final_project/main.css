@@ -6,15 +6,13 @@ img {
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
-  background:white; 
+  background:rgb(238, 218, 221); 
 }
 
 
 .container {
     width: 100%;
     padding: 6vh 5vw;
-    border: 5px;
-
 }
 
 .artworks {
@@ -42,14 +40,17 @@ body {
 }
 
 .artwork img {
-  width: var(--w, 70%);
+  width: auto;
+  height: auto;
+  max-width: 70%;
   max-height: 100%;
-  object-fit: contain;
   display: block;
   position: relative;
   transition: transform 0.3s ease;
-  border: solid 5px pink;
+  border: 12px solid;
+  border-image: radial-gradient(circle at top left, pink, transparent 70%) 1;
 }
+
 
 .artwork:hover img {
   transform: scale(1.3);
